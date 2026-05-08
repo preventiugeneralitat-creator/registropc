@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Desplegament Maqueta CCFF 3.5</title>
+    <style>
+        :root {
+            --primary-blue: #007bff;
+            --gov-red: #da291c;
+            --bg-gray: #f4f7f6;
+            --text-dark: #333;
+            --card-white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-gray);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--card-white);
+            border-bottom: 4px solid var(--gov-red);
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .section {
+            background: var(--card-white);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 { color: var(--gov-red); margin-bottom: 0.5rem; }
+        h2 { color: var(--primary-blue); border-bottom: 2px solid #eee; padding-bottom: 0.5rem; margin-top: 0; }
+        
+        .instruction-text {
+            font-weight: 500;
+            margin-bottom: 12px;
+            color: #444;
+            white-space: pre-line;
+        }
+
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 1rem;
+            border-radius: 5px;
+            font-family: 'Consolas', monospace;
+            margin: 1rem 0;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 0.5rem 0 2rem 0;
+            background: #fff;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .alert {
+            background-color: #fff3f3;
+            border-left: 5px solid var(--gov-red);
+            padding: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .nomenclatura-box {
+            background-color: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #777;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <p>GENERALITAT DE CATALUNYA - Departament d'Educació</p>
+    <h1>B1 Manual de desplegament maqueta CCFF 3.5</h1>
+    <p>Document Tècnic | 1 d'octubre de 2024</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>5. Configuració inicial del nou equip Windows 10</h2>
+        <p>En iniciar l'equip, el primer pas serà configurar-lo mitjançant l'script corresponent. El primer que farem serà descarregar el fitxer de dades de la URL: <a href="https://lt2a.ddns.net:1992/sharing/i9MepNq1n" target="_blank">https://lt2a.ddns.net:1992/sharing/i9MepNq1n</a></p>
+        
+        <p class="instruction-text">El guardarem a la ubicació %USERPROFILE%\Baixades</p>
+        <div class="image-container">
+            <img src="images/descarga.png" alt="Sdades">
+        </div>
+
+        <div class="alert">
+            <strong>⚠️ Avís:</strong> El fitxer Sdades es genera cada dia, i la seva validesa és diària. Cada dia s'ha d'actualitzar el fitxer.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Execució de la Configuració</h2>
+        <p class="instruction-text">Iniciarem l'indicador d'ordres com a administrador i executarem la comanda:</p>
+        
+        <div class="image-container">
+            <img src="images/Imatge Menú d'Inici de Windows.png" alt="Menú d'Inici de Windows">
+        </div>
+
+        <div class="code-block">C:\Windows\system32>configuracio.exe</div>
+
+        <p class="instruction-text">Executarem configuracio.exe</p>
+        <div class="image-container">
+            <img src="images/Captura de pantalla_8-5-2026_141810_.jpeg" alt="Executarem configuracio.exe">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Identificació de l'Equip</h2>
+        
+        <div class="instruction-text">
+            Demanarà el nom de l’equip, introduirem segon nomenclatura, li costa una mica obrir la finestra. 
+            Aquesta finestra pot quedar minimitzada a la barra d’ eines. 
+            
+            El nom del equip és la part del codi de centre amb una A,B,C,E al davant, el codi de centre sense el primer numero i seguit dels últims 7 dígits del SACE del equip.
+        </div>
+
+        <div class="nomenclatura-box">
+            <strong>A:</strong> CEB, MVO, BCO, BLL, VOC, CCE | exemple: <strong>A80611540049620</strong><br>
+            <strong>B:</strong> GIR | Exemple: <strong>B70059110049620</strong><br>
+            <strong>C:</strong> Lleida | Exemple: <strong>C50062880049620</strong><br>
+            <strong>E:</strong> Tarragona i Terres del Ebre | Exemple: <strong>E30061010049620</strong>
+        </div>
+
+        <div class="image-container">
+            <img src="images/configuracio inicial.png" alt="Configuració inicial del nom">
+        </div>
+
+        <p class="instruction-text">L’equip comença el procés de configuració. I l’equip es reinicia.</p>
+        <div class="image-container">
+            <img src="images/equip comença el procés de configuració. I l’equip es reinicia.png" alt="Reinici de l'equip">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Identificació del Centre</h2>
+        <p class="instruction-text">Introduirem el codi de centre i polsem el botó OK.</p>
+        <div class="image-container">
+            <img src="images/Introduirem el codi de centre i polsem el botó OK.png" alt="Introducció codi de centre">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Seguiment del Procés</h2>
+
+        <p class="instruction-text">El procés continua, configurant el servei d’impressió.</p>
+        <div class="image-container">
+            <img src="images/El procés continua, configurant el servei d’impressió.png" alt="Servei d'impressió">
+        </div>
+
+        <p class="instruction-text">El procés continua, instal·lant l’antivirus Kaspersky.</p>
+        <div class="image-container">
+            <img src="images/El procés continua, instal·lant l’antivirus Kaspersky.png" alt="Instal·lant Kaspersky">
+        </div>
+
+        <p class="instruction-text">Es registra la llicencia d’ Office 2016.</p>
+        <div class="image-container">
+            <img src="images/Es registra la llicencia d’ Office 2016.png" alt="Llicència Office">
+        </div>
+
+        <p class="instruction-text">Finalment es reiniciarà l’equip.</p>
+        <div class="image-container">
+            <img src="images/Finalment es reiniciarà l’equip.png" alt="Reinici final">
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Telefónica | Generalitat de Catalunya - Departament d'Educació</p>
+</footer>
+
+</body>
+</html>
